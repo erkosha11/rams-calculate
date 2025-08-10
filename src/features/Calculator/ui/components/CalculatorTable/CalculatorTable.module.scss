@@ -1,0 +1,14 @@
+.amountCell {
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.amountEditor {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+
+  .amountInput {
+    width: 140px;
+  }
+}

@@ -1,0 +1,58 @@
+.card,
+.cardWhite {
+  padding: 7px 15px;
+  width: 200px;
+  height: 60px;
+  box-shadow: none;
+  border: none !important;
+}
+
+.card {
+  background-color: var(--primary);
+
+  .text {
+    .title {
+      color: var(--card-bg);
+      margin: 0 !important;
+    }
+    .input {
+      background-color: transparent;
+      color: #fff;
+      border-bottom: 1px solid #fff;
+    }
+  }
+}
+
+.cardWhite {
+  .text {
+    .paragraph,
+    .percent,
+    .title {
+      margin: 0 !important;
+    }
+    .title {
+      color: var(--primary);
+    }
+
+    .percent {
+      color: var(--gold);
+    }
+  }
+}
+
+.textInput {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text);
+  padding: 0;
+  text-align: left;
+  border-bottom: 1px solid var(--primary);
+}
+
+.amountInput {
+  max-width: 120px;
+}
